@@ -1,0 +1,30 @@
+{
+  "total": 774,
+  "english": 732,
+  "fanOnly": 42,
+  "threeWay": 676,
+  "missingMTForEnglish": 56,
+  "coverage": 92.3,
+  "parts": [
+    {
+      "part": "EP.1 [1/4]",
+      "total": 146,
+      "matched": 132
+    },
+    {
+      "part": "EP.1 [2/4]",
+      "total": 255,
+      "matched": 247
+    },
+    {
+      "part": "EP.1 [3/4]",
+      "total": 212,
+      "matched": 159
+    },
+    {
+      "part": "EP.1 [4/4]",
+      "total": 161,
+      "matched": 138
+    }
+  ]
+}
