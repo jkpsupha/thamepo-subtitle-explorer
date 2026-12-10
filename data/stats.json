@@ -26,5 +26,75 @@
       "total": 161,
       "matched": 138
     }
-  ]
+  ],
+  "annotation": {
+    "annotated": 40,
+    "pending": 734,
+    "total": 774,
+    "status": "AI-assisted preliminary pilot; human verification required",
+    "fan": {
+      "strategies": {
+        "Literal translation": 9,
+        "Paraphrase": 29,
+        "Omission": 2
+      },
+      "scores": {
+        "Accuracy": {
+          "count": 40,
+          "average": 2.8,
+          "distribution": {
+            "2": 8,
+            "3": 32
+          }
+        },
+        "Naturalness": {
+          "count": 40,
+          "average": 3,
+          "distribution": {
+            "3": 40
+          }
+        },
+        "Tone": {
+          "count": 40,
+          "average": 2.95,
+          "distribution": {
+            "2": 2,
+            "3": 38
+          }
+        }
+      }
+    },
+    "mt": {
+      "strategies": {
+        "Literal translation": 34,
+        "Paraphrase": 5
+      },
+      "scores": {
+        "Accuracy": {
+          "count": 39,
+          "average": 2.95,
+          "distribution": {
+            "2": 2,
+            "3": 37
+          }
+        },
+        "Naturalness": {
+          "count": 39,
+          "average": 2.97,
+          "distribution": {
+            "2": 1,
+            "3": 38
+          }
+        },
+        "Tone": {
+          "count": 39,
+          "average": 2.95,
+          "distribution": {
+            "2": 2,
+            "3": 37
+          }
+        }
+      }
+    }
+  }
 }
