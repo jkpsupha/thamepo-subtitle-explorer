@@ -113,11 +113,37 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
 </section>
 
 <section class="view" id="analysis">
- <div class="panel" style="margin-bottom:16px"><div class="eyebrow">02 / Corpus Analysis</div><h2>Corpus overview</h2><p class="muted">The corpus overview describes subtitle availability across all 774 entries. The annotation results below are based only on a 40-entry AI-assisted pilot sample and must not be generalised to the full corpus.</p></div>
+ <div class="panel" style="margin-bottom:16px"><div class="eyebrow">02 / Corpus Analysis</div><h2>Corpus overview</h2><p class="muted">The corpus overview describes subtitle availability across all 774 entries. The project combines a 40-entry AI-assisted annotation pilot with a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p></div>
  <div class="chart-grid">
   <div class="panel chart-panel"><h3>Entries by video part</h3><p class="muted" style="font-size:12px">Total records and entries with all three subtitle versions.</p><div id="partChart"></div><div class="legend"><span><i class="dot" style="background:#c9bda9"></i>Total entries</span><span><i class="dot" style="background:#43877f"></i>Three-way matches</span></div></div>
   <div class="panel chart-panel"><h3>English-source coverage</h3><div style="display:flex;align-items:center;gap:18px;margin:22px 0"><div style="width:118px;height:118px;border-radius:50%;background:conic-gradient(var(--teal) 0 92.3%,#e9ddd0 92.3% 100%);display:grid;place-items:center"><div style="width:82px;height:82px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font: bold 22px Georgia;color:var(--burgundy)">92.3%</div></div><div><b>676 / 732</b><p class="muted" style="font-size:12px;margin:5px 0">English-source entries with both Chinese versions available.</p><b>56</b><p class="muted" style="font-size:12px;margin:3px 0">English-source entries without an available YouTube auto-translation.</p></div></div><div class="note">42 fan-subtitle entries have no matching English source line. They are retained in the corpus but excluded from direct three-way comparison.</div></div>
  </div>
+ <div class="panel" style="margin-top:16px">
+ <div class="eyebrow">Manual verification · n = 51</div>
+ <h2>Human quality verification</h2>
+ <p class="muted">A total of 51 entries were manually checked against the original English subtitles. Errors were identified in 24 entries (47.1%), while 27 entries had no identified errors.</p>
+
+ <div class="metrics" style="margin-top:16px">
+  <div class="metric"><strong>51</strong><span>Entries checked</span></div>
+  <div class="metric"><strong>24</strong><span>Entries with errors</span></div>
+  <div class="metric"><strong>47.1%</strong><span>Error rate</span></div>
+  <div class="metric"><strong>27</strong><span>No errors identified</span></div>
+ </div>
+
+ <h3>Error breakdown</h3>
+ <ul>
+  <li>23 errors in YouTube machine-translated subtitles.</li>
+  <li>1 addition identified in the fan-translated subtitles.</li>
+ </ul>
+
+ <h3>Correction process</h3>
+ <ul>
+  <li>20 machine-translation errors were corrected by adopting the corresponding fan translations after checking them against the English source.</li>
+  <li>3 machine-translation errors were independently retranslated by the researcher.</li>
+ </ul>
+
+ <p class="muted">The fan-translated version was not automatically treated as correct. All corrections were checked against the original English subtitles.</p>
+</div>
  <div class="panel" id="pilotAnalysis" style="margin-top:16px"><div class="eyebrow">Pilot annotation · n = 40</div><h2>Preliminary translation analysis</h2><div class="note">Important: These figures are AI-assisted preliminary annotations for the first 40 entries only. They have not been fully human-verified and are not representative statistics for all 774 corpus entries. The remaining 734 entries are not annotated.</div>
   <div class="metrics" style="margin-top:16px"><div class="metric"><strong id="annDone">40</strong><span>AI-assisted pilot entries</span></div><div class="metric"><strong id="annPending">734</strong><span>Pending annotation</span></div><div class="metric"><strong id="annProgress">5.2%</strong><span>Corpus annotated</span></div><div class="metric"><strong>3</strong><span>Quality dimensions</span></div></div>
   <div class="chart-grid"><div class="panel chart-panel"><h3>Fan translation · strategy</h3><div id="fanStrategyChart"></div></div><div class="panel chart-panel"><h3>YouTube auto-translation · strategy</h3><div id="mtStrategyChart"></div></div></div>
