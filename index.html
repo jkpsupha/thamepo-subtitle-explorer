@@ -165,11 +165,38 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
 
 
 <section class="view" id="analysis">
- <div class="panel" style="margin-bottom:16px"><div class="eyebrow">02 / Corpus Analysis</div><h2>Corpus overview</h2><p class="muted">The corpus overview describes subtitle availability across all 774 entries. The project combines a 40-entry AI-assisted annotation pilot with a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p></div>
+ <div class="panel" style="margin-bottom:16px"><div class="eyebrow">02 / Corpus Analysis</div><h2>Corpus overview</h2><p class="muted">The corpus overview describes subtitle availability across all 774 entries. The project includes a pilot coding exercise involving 25 subtitle entries (50 coding decisions) and a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p></div>
  <div class="chart-grid">
   <div class="panel chart-panel"><h3>Entries by video part</h3><p class="muted" style="font-size:12px">Total records and entries with all three subtitle versions.</p><div id="partChart"></div><div class="legend"><span><i class="dot" style="background:#c9bda9"></i>Total entries</span><span><i class="dot" style="background:#43877f"></i>Three-way matches</span></div></div>
   <div class="panel chart-panel"><h3>English-source coverage</h3><div style="display:flex;align-items:center;gap:18px;margin:22px 0"><div style="width:118px;height:118px;border-radius:50%;background:conic-gradient(var(--teal) 0 92.3%,#e9ddd0 92.3% 100%);display:grid;place-items:center"><div style="width:82px;height:82px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font: bold 22px Georgia;color:var(--burgundy)">92.3%</div></div><div><b>676 / 732</b><p class="muted" style="font-size:12px;margin:5px 0">English-source entries with both Chinese versions available.</p><b>56</b><p class="muted" style="font-size:12px;margin:3px 0">English-source entries without an available YouTube auto-translation.</p></div></div><div class="note">42 fan-subtitle entries have no matching English source line. They are retained in the corpus but excluded from direct three-way comparison.</div></div>
- </div>
+
+  <div class="panel chart-panel" id="availabilityHeatmapPanel">
+   <h3 data-en="Subtitle availability by video part" data-zh="各影片部分的字幕可用情況">Subtitle availability by video part</h3>
+   <p class="muted" style="font-size:12px" data-en="Select a cell to filter the corpus by video part and subtitle availability." data-zh="點選方格，可按影片部分及字幕可用情況篩選語料。">Select a cell to filter the corpus by video part and subtitle availability.</p>
+   <div id="availabilityHeatmap"></div>
+   <div class="legend">
+    <span><i class="dot" style="background:#43877f"></i>Three-way match</span>
+    <span><i class="dot" style="background:#c99a56"></i>No MT</span>
+    <span><i class="dot" style="background:#a77b91"></i>Fan only</span>
+   </div>
+  </div>
+</div>
+```
+
+這個熱圖會由 `corpus.json` 的實際資料自動計算，不會預先填入假數字。
+
+### 第二步：修正過時的 40 筆資料描述
+
+把最上方的 Corpus overview 段落換成：
+
+```html
+<p class="muted">The corpus overview describes subtitle availability across all 774 entries. The project includes a pilot coding exercise involving 25 subtitle entries (50 coding decisions) and a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p>
+```
+
+<badge color="success">完成這兩項後先停下來</badge>
+
+請告訴我「完成」，我再給你**整段可以直接替換的 JavaScript**，一次處理熱圖計算、圖表點擊篩選、語言切換，以及網址狀態保存。這樣可以避免你手動修改很多零散程式碼而出錯。
+</div>
  <div class="panel" style="margin-top:16px">
  <div class="eyebrow">Manual verification · n = 51</div>
  <h2>Human quality verification</h2>
