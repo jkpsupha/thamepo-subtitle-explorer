@@ -13,7 +13,20 @@ header:after{content:"";position:absolute;width:260px;height:260px;border:1px so
 h1{font-family:Georgia,serif;font-size:clamp(29px,4vw,48px);line-height:1.08;margin:10px 0 8px;font-weight:600}
 .subtitle{color:#f2ddd5;max-width:760px;margin:0;font-size:14px}
 .topline{display:flex;justify-content:space-between;align-items:center;gap:16px;position:relative;z-index:1}
-.lang{border:1px solid #ffffff70;color:white;background:transparent;border-radius:30px;padding:7px 13px;cursor:pointer}.researcher-label{position:relative;z-index:2;color:#f2d9cf;font-size:12px;font-weight:700;letter-spacing:.06em;text-align:right;white-space:nowrap}
+.lang{
+ border:1px solid #ffffff70;
+ color:white;
+ background:transparent;
+ border-radius:30px;
+ padding:7px 13px;
+ cursor:pointer;
+ font:inherit;
+}
+.lang.active{
+ background:white;
+ color:var(--burgundy);
+ font-weight:800;
+}.researcher-label{position:relative;z-index:2;color:#f2d9cf;font-size:12px;font-weight:700;letter-spacing:.06em;text-align:right;white-space:nowrap}
 nav{display:flex;gap:6px;flex-wrap:wrap;max-width:1180px;margin:18px auto 0;padding:0 24px}
 nav button{border:1px solid transparent;background:transparent;color:#f5e8df;padding:10px 15px;border-radius:24px;cursor:pointer;font-weight:650}
 nav button.active,nav button:hover{background:#fff;color:var(--burgundy)}
@@ -56,7 +69,20 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
 </head>
 <body>
 <header>
- <div class="topline"><div><div class="brand">Interactive Subtitle Corpus</div><h1>THAMEPO<br>Subtitle Translation Explorer</h1><p class="subtitle">Machine Translation vs. Fan Translation · English / Traditional Chinese</p></div><div class="researcher-label">SAHOTA Haylie 1155243221</div></div>
+<div class="topline">
+ <div>
+  <div class="brand">Interactive Subtitle Corpus</div>
+  <h1>THAMEPO<br>Subtitle Translation Explorer</h1>
+  <p class="subtitle">Machine Translation vs. Fan Translation · English / Traditional Chinese</p>
+ </div>
+ <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end">
+  <div class="researcher-label">SAHOTA Haylie 1155243221</div>
+  <div class="language-switch">
+   <button class="lang active" id="langEN" onclick="setLanguage('en')">EN</button>
+   <button class="lang" id="langZH" onclick="setLanguage('zh')">繁體中文</button>
+  </div>
+ </div>
+</div>
 </header>
 <nav aria-label="Main navigation">
  <button class="active" data-view="explorer">Explorer</button><button data-view="analysis">Analysis</button><button data-view="codebook">Codebook</button><button data-view="project">Project</button><button data-view="ai">AI Declaration</button>
