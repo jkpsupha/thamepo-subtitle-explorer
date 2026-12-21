@@ -152,23 +152,82 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
  </div>
 </section>
 
+
 <section class="view" id="codebook">
- <div class="panel"><div class="eyebrow">03 / Codebook</div><h2>Translation strategy framework</h2><p class="muted">The following categories are a proposed starting framework for annotating the Chinese subtitle versions. Final definitions and decision rules should be confirmed before coding the full corpus.</p>
- <div class="strategy-grid">
-  <div class="strategy"><b>Literal translation</b><p class="muted">A close rendering that largely follows the wording or structure of the source text.</p></div>
-  <div class="strategy"><b>Paraphrase</b><p class="muted">Re-expressing the source meaning in a different wording or structure.</p></div>
-  <div class="strategy"><b>Omission</b><p class="muted">Leaving out a source element or meaning in the target subtitle.</p></div>
-  <div class="strategy"><b>Addition</b><p class="muted">Introducing information or an explanatory element not explicitly stated in the source.</p></div>
-  <div class="strategy"><b>Cultural adaptation</b><p class="muted">Adjusting a culture-specific reference or expression for the target-language audience.</p></div>
- </div>
- <h3 style="margin-top:22px">Evaluation dimensions</h3>
- <div class="two-col">
-  <div class="strategy"><b>Accuracy</b><p class="muted">Does the Chinese subtitle convey the meaning of the English source in context?</p></div>
-  <div class="strategy"><b>Naturalness</b><p class="muted">Does the Chinese subtitle sound fluent and idiomatic?</p></div>
-  <div class="strategy"><b>Tone</b><p class="muted">Does the subtitle preserve the speaker’s tone, register and communicative intention?</p></div>
-  <div class="strategy"><b>Contextual appropriateness</b><p class="muted">Does the translation fit the surrounding dialogue and scene?</p></div>
- </div>
- <div class="note" style="margin-top:18px">Strategy labels and quality judgements are separate: a translation strategy does not automatically indicate whether a translation is good or poor.</div>
+ <div class="panel">
+  <div class="eyebrow">03 / Codebook</div>
+  <h2>Translation strategy framework</h2>
+  <p class="muted">This operational codebook is used to classify translation strategies in the English–Traditional Chinese subtitle corpus. The framework draws on translation procedures discussed by Vinay and Darbelnet (1995) and Newmark (1988). Each subtitle is coded according to its dominant strategy. More than one strategy may occur in a subtitle, but the most prominent one is recorded.</p>
+
+  <div class="strategy-grid">
+
+   <div class="strategy">
+    <b>1. Literal translation</b>
+    <p><strong>Definition:</strong> A close rendering that follows the source wording or structure while preserving its meaning.</p>
+    <p><strong>Theory source:</strong> Vinay and Darbelnet (1995), direct translation procedures.</p>
+    <p><strong>Decision rule:</strong> Use this category when the target subtitle closely corresponds to the source in meaning and structure, without substantial reformulation.</p>
+    <p><strong>Positive example (illustrative):</strong> “I miss you.” →「我想念你。」</p>
+    <p><strong>Negative example (illustrative):</strong> “I miss you.” →「沒有你在身邊，我很孤單。」 This is a reformulation rather than a close literal rendering.</p>
+    <p><strong>Boundary case:</strong> Minor grammatical changes required by Chinese sentence structure still count as literal translation if the wording remains close.</p>
+   </div>
+
+   <div class="strategy">
+    <b>2. Paraphrase</b>
+    <p><strong>Definition:</strong> Re-expressing the source meaning using different wording or sentence structure while retaining its central message.</p>
+    <p><strong>Theory source:</strong> Newmark (1988), communicative translation and translation procedures.</p>
+    <p><strong>Decision rule:</strong> Use this category when the translation changes the expression substantially but does not introduce or remove important information.</p>
+    <p><strong>Positive example (illustrative):</strong> “Calm down.” →「你先冷靜一下。」</p>
+    <p><strong>Negative example (illustrative):</strong> “Calm down.” →「你先冷靜一下，不要再生氣了。」 If the added instruction is not supported by the source, addition is also involved.</p>
+    <p><strong>Boundary case:</strong> A change in sentence structure alone does not automatically count as paraphrase; the degree of reformulation must be noticeable.</p>
+   </div>
+
+   <div class="strategy">
+    <b>3. Omission</b>
+    <p><strong>Definition:</strong> Leaving out information or a meaningful element present in the source subtitle.</p>
+    <p><strong>Theory source:</strong> Newmark (1988), translation procedures; operationalised here as a form of information reduction.</p>
+    <p><strong>Decision rule:</strong> Use this category when a meaningful source element is absent and cannot reasonably be understood from the translated wording.</p>
+    <p><strong>Positive example (illustrative):</strong> “I really miss you.” →「我想念你。」 The emphasis expressed by “really” is omitted.</p>
+    <p><strong>Negative example (illustrative):</strong> “I miss you.” →「我想念你。」 No meaningful information is omitted.</p>
+    <p><strong>Boundary case:</strong> Removing repetitions or fillers that do not affect meaning may be a subtitle condensation choice rather than a significant omission. Consider context before coding.</p>
+   </div>
+
+   <div class="strategy">
+    <b>4. Addition</b>
+    <p><strong>Definition:</strong> Introducing information, explanation or emphasis that is not explicitly present or sufficiently implied in the source.</p>
+    <p><strong>Theory source:</strong> Newmark (1988), translation procedures; operationalised here as information addition.</p>
+    <p><strong>Decision rule:</strong> Use this category when the target subtitle contains a meaningful element unsupported by the English source or its immediate context.</p>
+    <p><strong>Positive example (illustrative):</strong> “Come here.” →「快點過來，我有重要的事要告訴你。」 The additional explanation is not in the source.</p>
+    <p><strong>Negative example (illustrative):</strong> “Come here.” →「過來這邊。」 This does not introduce substantial new information.</p>
+    <p><strong>Boundary case:</strong> Chinese grammatical particles or contextually necessary words are not automatically additions if they do not introduce new meaning.</p>
+   </div>
+
+   <div class="strategy">
+    <b>5. Cultural adaptation</b>
+    <p><strong>Definition:</strong> Replacing or adjusting a culture-specific expression or reference to make it more understandable or appropriate for the target audience.</p>
+    <p><strong>Theory source:</strong> Vinay and Darbelnet (1995), adaptation as an oblique translation procedure.</p>
+    <p><strong>Decision rule:</strong> Use this category when a cultural reference or expression is deliberately replaced or adjusted for the target-language audience, rather than merely translated literally.</p>
+    <p><strong>Positive example (illustrative):</strong> Replacing a culture-specific food reference with a familiar local equivalent, where the context supports that substitution.</p>
+    <p><strong>Negative example (illustrative):</strong> Translating an ordinary greeting directly without changing its cultural reference.</p>
+    <p><strong>Boundary case:</strong> A natural-sounding translation is not necessarily cultural adaptation. There must be an identifiable culture-specific adjustment.</p>
+   </div>
+
+  </div>
+
+  <h3 style="margin-top:22px">Evaluation dimensions</h3>
+  <div class="two-col">
+   <div class="strategy"><b>Accuracy</b><p class="muted">Does the Chinese subtitle convey the meaning of the English source in context?</p></div>
+   <div class="strategy"><b>Naturalness</b><p class="muted">Does the Chinese subtitle sound fluent and idiomatic?</p></div>
+   <div class="strategy"><b>Tone</b><p class="muted">Does the subtitle preserve the speaker’s tone, register and communicative intention?</p></div>
+   <div class="strategy"><b>Contextual appropriateness</b><p class="muted">Does the translation fit the surrounding dialogue and scene?</p></div>
+  </div>
+
+  <div class="note" style="margin-top:18px">
+   Strategy labels and quality judgements are separate. A translation strategy does not automatically indicate whether a translation is good or poor. The English source and surrounding dialogue are used as the reference when evaluating both Chinese versions.
+  </div>
+
+  <h3 style="margin-top:22px">References</h3>
+  <p class="muted">Newmark, P. (1988). <em>A Textbook of Translation</em>. Prentice Hall.</p>
+  <p class="muted">Vinay, J.-P., &amp; Darbelnet, J. (1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em> (J. C. Sager &amp; M.-J. Hamel, Trans.). John Benjamins.</p>
  </div>
 </section>
 
