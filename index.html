@@ -919,9 +919,23 @@ function showDetail(id, update = true) {
 function setFilters(part, s) {
   $("partFilter").value = part || "";
   $("statusFilter").value = s || "";
+
+  // Switch to the Explorer view first
+  document.querySelectorAll("nav button").forEach(b => {
+    b.classList.toggle("active", b.dataset.view === "explorer");
+  });
+
+  document.querySelectorAll(".view").forEach(v => {
+    v.classList.toggle("active", v.id === "explorer");
+  });
+
+  // Apply the selected filters
   applyFilters();
-  document.getElementById("explorer").scrollIntoView({
-    behavior: "smooth"
+
+  // Scroll to the Explorer section
+  $("explorer").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
   });
 }
 
