@@ -166,25 +166,62 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
 
 <section class="view" id="analysis">
  <div class="panel" style="margin-bottom:16px"><div class="eyebrow">02 / Corpus Analysis</div><h2>Corpus overview</h2><p class="muted">The corpus overview describes subtitle availability across all 774 entries. The project includes a pilot coding exercise involving 25 subtitle entries (50 coding decisions) and a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p></div>
- <div class="chart-grid">
-  <div class="panel chart-panel"><h3>Entries by video part</h3><p class="muted" style="font-size:12px">Total records and entries with all three subtitle versions.</p><div id="partChart"></div><div class="legend"><span><i class="dot" style="background:#c9bda9"></i>Total entries</span><span><i class="dot" style="background:#43877f"></i>Three-way matches</span></div></div>
-  <div class="panel chart-panel"><h3>English-source coverage</h3><div style="display:flex;align-items:center;gap:18px;margin:22px 0"><div style="width:118px;height:118px;border-radius:50%;background:conic-gradient(var(--teal) 0 92.3%,#e9ddd0 92.3% 100%);display:grid;place-items:center"><div style="width:82px;height:82px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font: bold 22px Georgia;color:var(--burgundy)">92.3%</div></div><div><b>676 / 732</b><p class="muted" style="font-size:12px;margin:5px 0">English-source entries with both Chinese versions available.</p><b>56</b><p class="muted" style="font-size:12px;margin:3px 0">English-source entries without an available YouTube auto-translation.</p></div></div><div class="note">42 fan-subtitle entries have no matching English source line. They are retained in the corpus but excluded from direct three-way comparison.</div></div>
+
+<div class="chart-grid">
+
+  <div class="panel chart-panel">
+   <h3 data-en="Entries by video part" data-zh="各影片部分的語料數量">Entries by video part</h3>
+   <p class="muted" style="font-size:12px"
+    data-en="Total records and entries with all three subtitle versions."
+    data-zh="各影片部分的語料總數，以及同時具備三種字幕版本的筆數。">Total records and entries with all three subtitle versions.</p>
+   <div id="partChart"></div>
+   <div class="legend">
+    <span><i class="dot" style="background:#c9bda9"></i><span data-en="Total entries" data-zh="語料總數">Total entries</span></span>
+    <span><i class="dot" style="background:#43877f"></i><span data-en="Three-way matches" data-zh="三語對照">Three-way matches</span></span>
+   </div>
+  </div>
+
+  <div class="panel chart-panel">
+   <h3 data-en="English-source coverage" data-zh="英文原文覆蓋率">English-source coverage</h3>
+   <div style="display:flex;align-items:center;gap:18px;margin:22px 0">
+    <div style="width:118px;height:118px;border-radius:50%;background:conic-gradient(var(--teal) 0 92.3%,#e9ddd0 92.3% 100%);display:grid;place-items:center">
+     <div style="width:82px;height:82px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font:bold 22px Georgia;color:var(--burgundy)">92.3%</div>
+    </div>
+    <div>
+     <b>676 / 732</b>
+     <p class="muted" style="font-size:12px;margin:5px 0"
+      data-en="English-source entries with both Chinese versions available."
+      data-zh="同時具備兩種中文譯文的英文原文筆數。">English-source entries with both Chinese versions available.</p>
+     <b>56</b>
+     <p class="muted" style="font-size:12px;margin:3px 0"
+      data-en="English-source entries without an available YouTube auto-translation."
+      data-zh="沒有 YouTube 自動翻譯版本的英文原文筆數。">English-source entries without an available YouTube auto-translation.</p>
+    </div>
+   </div>
+   <div class="note"
+    data-en="42 fan-subtitle entries have no matching English source line. They are retained in the corpus but excluded from direct three-way comparison."
+    data-zh="另有 42 筆粉絲字幕沒有相應的英文原文。這些紀錄仍保留在語料庫中，但不納入直接三語對照。">42 fan-subtitle entries have no matching English source line. They are retained in the corpus but excluded from direct three-way comparison.</div>
+  </div>
 
   <div class="panel chart-panel" id="availabilityHeatmapPanel">
    <h3 data-en="Subtitle availability by video part" data-zh="各影片部分的字幕可用情況">Subtitle availability by video part</h3>
-   <p class="muted" style="font-size:12px" data-en="Select a cell to filter the corpus by video part and subtitle availability." data-zh="點選方格，可按影片部分及字幕可用情況篩選語料。">Select a cell to filter the corpus by video part and subtitle availability.</p>
+   <p class="muted" style="font-size:12px"
+    data-en="Select a cell to filter the corpus by video part and subtitle availability."
+    data-zh="點選方格，可按影片部分及字幕可用情況篩選語料。">Select a cell to filter the corpus by video part and subtitle availability.</p>
    <div id="availabilityHeatmap"></div>
    <div class="legend">
-    <span><i class="dot" style="background:#43877f"></i>Three-way match</span>
-    <span><i class="dot" style="background:#c99a56"></i>No MT</span>
-    <span><i class="dot" style="background:#a77b91"></i>Fan only</span>
+    <span><i class="dot" style="background:#43877f"></i><span data-en="Three-way match" data-zh="三語對照">Three-way match</span></span>
+    <span><i class="dot" style="background:#c99a56"></i><span data-en="No MT" data-zh="沒有機器翻譯">No MT</span></span>
+    <span><i class="dot" style="background:#a77b91"></i><span data-en="Fan only" data-zh="只有粉絲字幕">Fan only</span></span>
    </div>
   </div>
+
 </div>
 
-<p class="muted">The corpus overview describes subtitle availability across all 774 entries. The project includes a pilot coding exercise involving 25 subtitle entries (50 coding decisions) and a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p>
+<p class="muted"
+ data-en="The corpus overview describes subtitle availability across all 774 entries. The project includes a pilot coding exercise involving 25 subtitle entries (50 coding decisions) and a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately."
+ data-zh="語料總覽呈現全部 774 筆紀錄的字幕可用情況。本研究另包括 25 筆字幕的試編碼（共 50 個編碼決定），以及獨立進行的 51 筆人工核對。兩項工作目的不同，因此分開呈現。">The corpus overview describes subtitle availability across all 774 entries. The project includes a pilot coding exercise involving 25 subtitle entries (50 coding decisions) and a separate manual verification sample of 51 entries. These two activities serve different purposes and are reported separately.</p>
 
-<badge color="success">
 
 
 <div class="panel" style="margin-top:16px">
