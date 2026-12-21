@@ -65,16 +65,25 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
 .hidden{display:none!important}
 @media(max-width:800px){.hero-grid,.chart-grid,.two-col{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}.detail-grid{grid-template-columns:1fr}.topline{align-items:flex-start}.researcher-label{white-space:normal;max-width:180px}.strategy-grid{grid-template-columns:1fr}}
 @media(max-width:480px){nav{padding:0 14px}nav button{padding:8px 10px;font-size:12px}main{padding:0 14px 40px}.metrics{gap:8px}.metric{padding:12px}.metric strong{font-size:25px}.toolbar{grid-template-columns:1fr}.toolbar input{grid-column:auto}}
-</style>
-</head>
-<body>
+
 <header>
 <div class="topline">
  <div>
-  <div class="brand">Interactive Subtitle Corpus</div>
-  <h1>THAMEPO<br>Subtitle Translation Explorer</h1>
-  <p class="subtitle">Machine Translation vs. Fan Translation · English / Traditional Chinese</p>
+  <div class="brand"
+   data-en="Interactive Subtitle Corpus"
+   data-zh="互動式字幕語料庫">Interactive Subtitle Corpus</div>
+
+  <h1>THAMEPO<br>
+   <span
+    data-en="Subtitle Translation Explorer"
+    data-zh="字幕翻譯探索平台">Subtitle Translation Explorer</span>
+  </h1>
+
+  <p class="subtitle"
+   data-en="Machine Translation vs. Fan Translation · English / Traditional Chinese"
+   data-zh="機器翻譯與粉絲翻譯比較 · 英文／繁體中文">Machine Translation vs. Fan Translation · English / Traditional Chinese</p>
  </div>
+
  <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end">
   <div class="researcher-label">SAHOTA Haylie 1155243221</div>
   <div class="language-switch">
@@ -84,6 +93,7 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
  </div>
 </div>
 </header>
+
 <nav aria-label="Main navigation">
  <button class="active" data-view="explorer" data-en="Explorer" data-zh="語料探索">Explorer</button>
  <button data-view="analysis" data-en="Analysis" data-zh="數據分析">Analysis</button>
