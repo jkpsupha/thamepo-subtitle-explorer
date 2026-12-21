@@ -196,13 +196,38 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
 
  <p class="muted">The fan-translated version was not automatically treated as correct. All corrections were checked against the original English subtitles.</p>
 </div>
- <div class="panel" id="pilotAnalysis" style="margin-top:16px"><div class="eyebrow">Pilot annotation · n = 40</div><h2>Preliminary translation analysis</h2><div class="note">Important: These figures are AI-assisted preliminary annotations for the first 40 entries only. They have not been fully human-verified and are not representative statistics for all 774 corpus entries. The remaining 734 entries are not annotated.</div>
-  <div class="metrics" style="margin-top:16px"><div class="metric"><strong id="annDone">40</strong><span>AI-assisted pilot entries</span></div><div class="metric"><strong id="annPending">734</strong><span>Pending annotation</span></div><div class="metric"><strong id="annProgress">5.2%</strong><span>Corpus annotated</span></div><div class="metric"><strong>3</strong><span>Quality dimensions</span></div></div>
-  <div class="chart-grid"><div class="panel chart-panel"><h3>Fan translation · strategy</h3><div id="fanStrategyChart"></div></div><div class="panel chart-panel"><h3>YouTube auto-translation · strategy</h3><div id="mtStrategyChart"></div></div></div>
-  <div class="chart-grid" style="margin-top:14px"><div class="panel chart-panel"><h3>Fan translation · mean quality scores</h3><div id="fanQualityChart"></div></div><div class="panel chart-panel"><h3>YouTube auto-translation · mean quality scores</h3><div id="mtQualityChart"></div></div></div>
-  <p class="muted" style="font-size:11px;margin-top:12px">Scores use a 1–3 scale for accuracy, naturalness and tone. Strategy counts exclude N/A. All pilot results are provisional and subject to human review.</p>
+ 
+<div class="panel" id="pilotAnalysis" style="margin-top:16px">
+  <div class="eyebrow" data-en="Pilot Coding · n = 25" data-zh="試行編碼 · n = 25">Pilot Coding · n = 25</div>
+  <h2 data-en="Translation strategy comparison" data-zh="翻譯策略比較">Translation strategy comparison</h2>
+  <div class="note" data-en="These results are based on the researcher's pilot coding of 25 subtitle entries. Each entry was coded separately for machine translation and fan translation, producing 50 coding decisions. These preliminary findings are not statistics for the full corpus of 774 entries." data-zh="以下結果來自研究者對 25 筆字幕進行的試行編碼。每筆字幕分別分析機器翻譯及粉絲翻譯，因此共有 50 個編碼決定。這些初步結果並不代表全部 774 筆語料的統計情況。">These results are based on the researcher's pilot coding of 25 subtitle entries. Each entry was coded separately for machine translation and fan translation, producing 50 coding decisions. These preliminary findings are not statistics for the full corpus of 774 entries.</div>
+
+  <div class="metrics" style="margin-top:16px">
+   <div class="metric"><strong>25</strong><span data-en="Pilot entries" data-zh="試行編碼字幕數">Pilot entries</span></div>
+   <div class="metric"><strong>50</strong><span data-en="Coding decisions" data-zh="編碼決定總數">Coding decisions</span></div>
+   <div class="metric"><strong>5</strong><span data-en="Strategy categories" data-zh="翻譯策略類別">Strategy categories</span></div>
+   <div class="metric"><strong>2</strong><span data-en="Subtitle types" data-zh="字幕類型">Subtitle types</span></div>
+  </div>
+
+  <div class="chart-grid">
+   <div class="panel chart-panel">
+    <h3 data-en="Fan translation · strategy counts" data-zh="粉絲翻譯・策略數量">Fan translation · strategy counts</h3>
+    <div id="fanStrategyChart"></div>
+   </div>
+   <div class="panel chart-panel">
+    <h3 data-en="YouTube machine translation · strategy counts" data-zh="YouTube 機器翻譯・策略數量">YouTube machine translation · strategy counts</h3>
+    <div id="mtStrategyChart"></div>
+   </div>
+  </div>
+
+  <div class="note" style="margin-top:14px">
+   <strong data-en="Interpretation:" data-zh="初步分析：">Interpretation:</strong>
+   <span data-en="Machine translation relied mainly on literal translation (20/25, 80%), whereas fan translation used paraphrase more frequently (13/25, 52%). Omission appeared in four machine-translated entries and two fan-translated entries. Cultural adaptation was identified once in the fan translation." data-zh="機器翻譯主要採用直譯（20/25，80%）；粉絲翻譯則較常使用意譯（13/25，52%）。機器翻譯有 4 筆省略，粉絲翻譯有 2 筆省略；粉絲翻譯另有 1 筆文化調適。">Machine translation relied mainly on literal translation (20/25, 80%), whereas fan translation used paraphrase more frequently (13/25, 52%). Omission appeared in four machine-translated entries and two fan-translated entries. Cultural adaptation was identified once in the fan translation.</span>
+  </div>
+  <p class="muted" style="font-size:11px;margin-top:12px" data-en="Counts are based on the final pilot coding of 25 entries. Percentages are calculated separately for each subtitle type, with 25 entries as the denominator." data-zh="數據根據最終完成的 25 筆試行編碼計算。兩種字幕的百分比分別以各自的 25 筆項目為分母。">Counts are based on the final pilot coding of 25 entries. Percentages are calculated separately for each subtitle type, with 25 entries as the denominator.</p>
  </div>
 </section>
+
 
 
 <section class="view" id="codebook">
@@ -364,10 +389,57 @@ $("entries").innerHTML=items.map(r=>`<article class="entry" data-id="${esc(r.id)
 document.querySelectorAll(".entry").forEach(el=>el.addEventListener("click",()=>showDetail(el.dataset.id)))}
 function showDetail(id){selectedIndex=corpus.findIndex(r=>r.id===id);const r=corpus[selectedIndex];if(!r)return;$("detailPanel").classList.remove("hidden");$("detailId").textContent=r.id;$("detailPart").textContent=r.part;$("detailEnglish").textContent=r.english||"No matching English source line";$("detailFan").textContent=r.fan||"—";$("detailMT").textContent=r.youtube==="/"?"Unavailable in the source spreadsheet":(r.youtube||"Not entered");$("detailEnTime").textContent=`English: ${r.enStart||"—"} – ${r.enEnd||"—"}`;$("detailFanTime").textContent=`Fan: ${r.fanStart||"—"} – ${r.fanEnd||"—"}`;$("detailNotes").textContent=[r.pairingNote,r.reviewNote].filter(Boolean).join(" · ");$("detailPanel").scrollIntoView({behavior:"smooth",block:"nearest"})}
 function renderChart(){const max=Math.max(...stats.parts.map(x=>x.total));$("partChart").innerHTML=stats.parts.map(x=>`<div class="bar-row"><b>${esc(x.part.replace("EP.1 ",""))}</b><div><div class="bar-track"><div class="bar-fill total" style="width:${x.total/max*100}%"></div></div><div class="bar-track" style="margin-top:5px"><div class="bar-fill" style="width:${x.matched/max*100}%"></div></div></div><b style="text-align:right">${x.matched}/${x.total}</b></div>`).join("")}
-function renderMiniBars(target,data,total){const entries=Object.entries(data||{});$(target).innerHTML=entries.length?entries.map(([k,v])=>`<div class="bar-row"><b>${esc(k)}</b><div class="bar-track"><div class="bar-fill" style="width:${total? v/total*100:0}%"></div></div><b style="text-align:right">${v}</b></div>`).join(""):'<p class="muted">No coded items.</p>'}
-function renderQuality(target,data){const labels=['Accuracy','Naturalness','Tone'];$(target).innerHTML=labels.map(k=>{const v=data?.[k]?.average;return `<div class="bar-row"><b>${k}</b><div class="bar-track"><div class="bar-fill" style="width:${v? v/3*100:0}%"></div></div><b style="text-align:right">${v??'—'} / 3</b></div>`}).join('')}
-function renderAnnotation(){const a=stats.annotation;if(!a)return;$('annDone').textContent=a.annotated;$('annPending').textContent=a.pending;$('annProgress').textContent=(a.annotated/a.total*100).toFixed(1)+'%';renderMiniBars('fanStrategyChart',a.fan.strategies,a.annotated);renderMiniBars('mtStrategyChart',a.mt.strategies,a.annotated);renderQuality('fanQualityChart',a.fan.scores);renderQuality('mtQualityChart',a.mt.scores)}
+let currentLanguage = 'en';
 
+const strategyLabels = {
+  "Literal translation": "直譯",
+  "Paraphrase": "意譯",
+  "Omission": "省略",
+  "Addition": "增譯",
+  "Cultural adaptation": "文化調適"
+};
+
+function renderMiniBars(target, data, total) {
+  const entries = Object.entries(data || {});
+  $(target).innerHTML = entries.length
+    ? entries.map(([k, v]) => {
+        const label = currentLanguage === 'zh'
+          ? (strategyLabels[k] || k)
+          : k;
+        const percentage = (v / total * 100).toFixed(0);
+        return `<div class="bar-row">
+          <b>${esc(label)}</b>
+          <div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:${total ? v / total * 100 : 0}%"></div>
+            </div>
+          </div>
+          <b style="text-align:right">${v} (${percentage}%)</b>
+        </div>`;
+      }).join('')
+    : '<p class="muted">No coded items.</p>';
+}
+
+function renderAnnotation() {
+  const mtStrategies = {
+    "Literal translation": 20,
+    "Paraphrase": 1,
+    "Omission": 4,
+    "Addition": 0,
+    "Cultural adaptation": 0
+  };
+
+  const fanStrategies = {
+    "Literal translation": 9,
+    "Paraphrase": 13,
+    "Omission": 2,
+    "Addition": 0,
+    "Cultural adaptation": 1
+  };
+
+  renderMiniBars('fanStrategyChart', fanStrategies, 25);
+  renderMiniBars('mtStrategyChart', mtStrategies, 25);
+}
 function exportCSV(){const cols=["id","part","enStart","enEnd","english","fanStart","fanEnd","fan","youtube","pairingNote","reviewNote"];const header=["Entry ID","Video part","English start","English end","English subtitle","Fan start","Fan end","Fan translation","YouTube auto-translation","Pairing note","Review note"];const quote=v=>'"'+String(v??"").replace(/"/g,'""')+'"';const rows=[header,...filtered.map(r=>cols.map(c=>r[c]))];const csv="\ufeff"+rows.map(row=>row.map(quote).join(",")).join("\r\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="thamepo_filtered_corpus.csv";a.click();URL.revokeObjectURL(a.href)}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===b.dataset.view))}));
 $("search").addEventListener("input",applyFilters);$("partFilter").addEventListener("change",applyFilters);$("statusFilter").addEventListener("change",applyFilters);$("exportBtn").addEventListener("click",exportCSV);$("prev").addEventListener("click",()=>{if(page>0){page--;renderEntries()}});$("next").addEventListener("click",()=>{if((page+1)*pageSize<filtered.length){page++;renderEntries()}});
@@ -375,11 +447,13 @@ $("detailPrev").addEventListener("click",()=>{if(selectedIndex>0)showDetail(corp
 
 init();
 function setLanguage(lang) {
-  document.querySelectorAll('[data-en][data-zh]').forEach(element => {
+ currentLanguage = lang; 
+ document.querySelectorAll('[data-en][data-zh]').forEach(element => {
     element.textContent = lang === 'zh'
       ? element.getAttribute('data-zh')
       : element.getAttribute('data-en');
-  });
+    renderAnnotation();
+ });
 
   document.querySelectorAll('[data-en-placeholder][data-zh-placeholder]').forEach(element => {
     element.placeholder = lang === 'zh'
