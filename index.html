@@ -376,16 +376,240 @@ footer{max-width:1180px;padding:20px 24px 35px;margin:auto;color:var(--muted);fo
  </div>
 </section>
 
+
 <section class="view" id="project">
- <div class="panel"><div class="eyebrow">04 / Project</div><h2>About this corpus</h2><p>This project compares YouTube auto-translated Traditional Chinese subtitles with fan-translated Traditional Chinese subtitles in Episode One of the Thai series <i>ThamePo: Heart That Skips a Beat</i>, using the English subtitle track as a common source text.</p>
- <div class="metrics"><div class="metric"><strong>4</strong><span>Video parts</span></div><div class="metric"><strong>774</strong><span>Corpus entries</span></div><div class="metric"><strong>3</strong><span>Subtitle versions</span></div><div class="metric"><strong>1</strong><span>Episode</span></div></div>
- <h3>Research question</h3><p>How do YouTube auto-translated and fan-translated Chinese subtitles differ when translating the same English subtitle lines?</p>
- <h3>Corpus scope and limitations</h3><p class="muted">The dataset contains 774 rows. Of these, 732 have English source text and 676 have all three subtitle versions available. Some fan-subtitle entries have no corresponding English line, and some English-source entries do not have an available YouTube auto-translation. These records are preserved and treated separately rather than forced into direct comparison.</p>
- <h3>Annotation status</h3><p class="muted">A preliminary AI-assisted annotation pilot has been completed for the first 40 entries. The remaining 734 entries are marked as pending. The pilot labels and scores require human verification and are presented separately from the full-corpus statistics.</p>
- <h3>Data structure</h3><p class="muted">Each record includes an entry ID, video part, English and fan-subtitle timestamps, English source text, fan translation, YouTube auto-translation and pairing notes. The downloadable workbook also includes the annotation codebook, pilot labels and annotation-status tracking.</p>
- <p><a class="btn" href="downloads/ThamePo_EP1_GitHub_Ready_AI_Assisted_Annotation.xlsx" download>Download annotated corpus workbook</a></p>
+
+ <div class="panel">
+  <div class="eyebrow">04 / Project</div>
+  <h2 data-en="Learning Report" data-zh="學習報告">Learning Report</h2>
+
+  <p class="muted"
+   data-en="Machine Translation vs. Fan Translation: A Comparative Corpus Study of Chinese Subtitles in ThamePo: Heart That Skips a Beat."
+   data-zh="機器翻譯與粉絲翻譯：泰劇《ThamePo: Heart That Skips a Beat》中文字幕的語料比較研究。">
+   Machine Translation vs. Fan Translation: A Comparative Corpus Study of Chinese Subtitles in ThamePo: Heart That Skips a Beat.
+  </p>
+
+  <div class="metrics">
+   <div class="metric"><strong>774</strong><span data-en="Corpus entries" data-zh="語料條目">Corpus entries</span></div>
+   <div class="metric"><strong>676</strong><span data-en="Three-way matches" data-zh="三語對照條目">Three-way matches</span></div>
+   <div class="metric"><strong>51</strong><span data-en="Manually verified" data-zh="人工核實條目">Manually verified</span></div>
+   <div class="metric"><strong>25</strong><span data-en="Pilot coding entries" data-zh="試編碼條目">Pilot coding entries</span></div>
+  </div>
  </div>
+
+ <!-- 1. Origin -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">01 / Origin</div>
+  <h2 data-en="Origin of the study" data-zh="研究起源">Origin of the study</h2>
+  <p data-en="This project originated from an interest in online video subtitles and the different ways in which translated subtitles are produced and consumed. YouTube provides machine-generated translation features, while fan communities may also produce their own subtitles. These two forms of translation offer an opportunity to examine how technology and human translators handle the same source dialogue."
+   data-zh="本研究源於我對網上影片字幕，以及不同字幕翻譯方式的興趣。YouTube 提供機器翻譯功能，而粉絲社群亦可能自行製作字幕。這兩種翻譯方式讓我有機會比較科技與人類譯者如何處理相同的原文對話。">
+   This project originated from an interest in online video subtitles and the different ways in which translated subtitles are produced and consumed. YouTube provides machine-generated translation features, while fan communities may also produce their own subtitles. These two forms of translation offer an opportunity to examine how technology and human translators handle the same source dialogue.
+  </p>
+  <p data-en="I selected the Thai series ThamePo: Heart That Skips a Beat as the focus of the study because its YouTube subtitle materials provided English source subtitles, machine-translated Traditional Chinese subtitles and fan-translated Traditional Chinese subtitles for comparison."
+   data-zh="我選擇泰劇《ThamePo: Heart That Skips a Beat》作為研究對象，因為其 YouTube 字幕材料提供英文原文、機器翻譯的繁體中文字幕，以及粉絲翻譯的繁體中文字幕，適合進行比較。">
+   I selected the Thai series ThamePo: Heart That Skips a Beat as the focus of the study because its YouTube subtitle materials provided English source subtitles, machine-translated Traditional Chinese subtitles and fan-translated Traditional Chinese subtitles for comparison.
+  </p>
+ </div>
+
+ <!-- 2. Background -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">02 / Background</div>
+  <h2 data-en="Research background" data-zh="研究背景">Research background</h2>
+  <p data-en="Machine translation has become increasingly accessible through online platforms. YouTube's automatic translation function allows viewers to access subtitles in languages beyond the original video language. At the same time, fan translators contribute to online viewing communities by producing subtitles for audiences who share an interest in particular programmes or performers."
+   data-zh="隨著網上平台普及，機器翻譯變得越來越容易使用。YouTube 的自動翻譯功能讓觀眾可以透過不同語言的字幕觀看影片。另一方面，粉絲譯者亦會為網上觀眾社群製作字幕，服務對特定節目或表演者有興趣的觀眾。">
+   Machine translation has become increasingly accessible through online platforms. YouTube's automatic translation function allows viewers to access subtitles in languages beyond the original video language. At the same time, fan translators contribute to online viewing communities by producing subtitles for audiences who share an interest in particular programmes or performers.
+  </p>
+  <p data-en="However, the two approaches may differ in their treatment of wording, context, tone and cultural expressions. A comparison using the same English subtitle track as a common reference makes it possible to examine these differences more systematically."
+   data-zh="然而，兩種翻譯方式在用詞、語境、語氣及文化表達的處理上可能有所不同。以相同的英文字幕作為共同參照，可以更有系統地分析兩者之間的差異。">
+   However, the two approaches may differ in their treatment of wording, context, tone and cultural expressions. A comparison using the same English subtitle track as a common reference makes it possible to examine these differences more systematically.
+  </p>
+ </div>
+
+ <!-- 3. Research Gap -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">03 / Research Gap</div>
+  <h2 data-en="Research gap" data-zh="研究缺口">Research gap</h2>
+  <p data-en="This project focuses on a specific comparison between YouTube machine-translated Traditional Chinese subtitles and fan-translated Traditional Chinese subtitles from the same episode. Rather than evaluating translation quality through general impressions, it uses aligned subtitle entries, a shared English source and an operational coding framework to examine translation strategies."
+   data-zh="本研究集中比較同一集劇集中 YouTube 機器翻譯的繁體中文字幕與粉絲翻譯的繁體中文字幕。研究並非單靠整體印象評價翻譯質素，而是透過對照字幕條目、共同的英文原文，以及具體的編碼框架，分析兩種翻譯所採用的策略。">
+   This project focuses on a specific comparison between YouTube machine-translated Traditional Chinese subtitles and fan-translated Traditional Chinese subtitles from the same episode. Rather than evaluating translation quality through general impressions, it uses aligned subtitle entries, a shared English source and an operational coding framework to examine translation strategies.
+  </p>
+  <p data-en="The project therefore addresses a practical, small-scale research question: how do these two subtitle types differ when translating the same dialogue, and what can a close comparison reveal about their handling of meaning and context? The findings are specific to the selected episode and dataset, rather than claims about all machine or fan translations."
+   data-zh="因此，本研究探討一個具體而小規模的問題：當兩種字幕翻譯相同對話時，它們有何差異？仔細比較又能揭示兩者如何處理意思及語境？研究結果只適用於本研究選取的劇集及語料，並不代表所有機器翻譯或粉絲翻譯的情況。">
+   The project therefore addresses a practical, small-scale research question: how do these two subtitle types differ when translating the same dialogue, and what can a close comparison reveal about their handling of meaning and context? The findings are specific to the selected episode and dataset, rather than claims about all machine or fan translations.
+  </p>
+ </div>
+
+ <!-- 4. Research Questions -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">04 / Research Questions</div>
+  <h2 data-en="Research questions" data-zh="研究問題">Research questions</h2>
+  <ol>
+   <li data-en="How do YouTube machine-translated and fan-translated Traditional Chinese subtitles differ when translating the same English subtitle lines?"
+    data-zh="YouTube 機器翻譯與粉絲翻譯的繁體中文字幕，在翻譯相同英文字幕時有何差異？">
+    How do YouTube machine-translated and fan-translated Traditional Chinese subtitles differ when translating the same English subtitle lines?
+   </li>
+   <li data-en="What translation strategies are most frequently observed in the pilot sample of machine-translated and fan-translated subtitles?"
+    data-zh="在機器翻譯及粉絲翻譯的試編碼樣本中，最常見的翻譯策略是甚麼？">
+    What translation strategies are most frequently observed in the pilot sample of machine-translated and fan-translated subtitles?
+   </li>
+   <li data-en="What types of translation problems can be identified through manual verification against the English source?"
+    data-zh="透過對照英文原文進行人工核實，可以識別出哪些翻譯問題？">
+    What types of translation problems can be identified through manual verification against the English source?
+   </li>
+  </ol>
+ </div>
+
+ <!-- 5. Method -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">05 / Method</div>
+  <h2 data-en="Research methodology" data-zh="研究方法">Research methodology</h2>
+
+  <h3 data-en="5.1 Corpus collection" data-zh="5.1 語料收集">5.1 Corpus collection</h3>
+  <p data-en="The corpus was manually compiled from four YouTube video parts covering Episode One of ThamePo: Heart That Skips a Beat. The English subtitle track was used as the common source text. Each record was organised with its entry ID, video part, available timestamps, English subtitle, fan translation, YouTube auto-translation and relevant pairing or review notes."
+   data-zh="本研究從 YouTube 上四段涵蓋《ThamePo: Heart That Skips a Beat》第一集的影片收集字幕，並以英文字幕作為共同原文。每筆資料均整理其條目編號、影片部分、可取得的時間戳、英文字幕、粉絲翻譯、YouTube 自動翻譯，以及相關配對或核對備註。">
+   The corpus was manually compiled from four YouTube video parts covering Episode One of ThamePo: Heart That Skips a Beat. The English subtitle track was used as the common source text. Each record was organised with its entry ID, video part, available timestamps, English subtitle, fan translation, YouTube auto-translation and relevant pairing or review notes.
+  </p>
+
+  <p data-en="The complete dataset contains 774 entries. Among these, 732 entries have English source text and 676 contain all three versions required for direct comparison. The three-way coverage is therefore approximately 92.3% of entries with English source text."
+   data-zh="完整語料庫共有 774 筆資料，其中 732 筆有英文原文，676 筆同時具備三種字幕版本，可作直接比較。因此，在具有英文原文的條目中，三語對照覆蓋率約為 92.3%。">
+   The complete dataset contains 774 entries. Among these, 732 entries have English source text and 676 contain all three versions required for direct comparison. The three-way coverage is therefore approximately 92.3% of entries with English source text.
+  </p>
+
+  <h3 data-en="5.2 Sampling and manual verification" data-zh="5.2 抽樣及人工核實">5.2 Sampling and manual verification</h3>
+  <p data-en="A random sample of 50 entries was selected for manual verification using random seed 3620 and sampling without replacement. One additional entry was unintentionally included because the researcher initially believed that one entry was missing from the sample. This was discovered after checking had been completed. Therefore, 51 entries were ultimately verified."
+   data-zh="研究使用隨機種子 3620，從語料庫中以不重複抽樣方式選取 50 筆資料作人工核實。由於研究者當時誤以為少了一筆資料，檢查過程中額外加入了一筆，並在完成核實後才發現。因此，最終共核實 51 筆資料。">
+   A random sample of 50 entries was selected for manual verification using random seed 3620 and sampling without replacement. One additional entry was unintentionally included because the researcher initially believed that one entry was missing from the sample. This was discovered after checking had been completed. Therefore, 51 entries were ultimately verified.
+  </p>
+
+  <p data-en="Each selected subtitle was checked against the original English source. Errors were identified in 24 of the 51 entries (47.1%). Of these, 23 involved YouTube machine-translated subtitles and one involved an addition in a fan-translated subtitle. Among the 23 machine translation errors, 20 were corrected by adopting the corresponding fan-translated versions after checking them against the English source. The remaining three were independently retranslated by the researcher. The fan-translated addition was recorded separately."
+   data-zh="研究者逐筆將抽中的字幕與英文原文核對。51 筆資料中，有 24 筆發現錯誤，佔 47.1%。當中 23 筆涉及 YouTube 機器翻譯，另有 1 筆涉及粉絲翻譯的增譯問題。在 23 筆機器翻譯錯誤中，20 筆在核對英文原文後採用了相應的粉絲翻譯作修正，其餘 3 筆則由研究者自行重新翻譯。粉絲翻譯的增譯問題則獨立記錄。">
+   Each selected subtitle was checked against the original English source. Errors were identified in 24 of the 51 entries (47.1%). Of these, 23 involved YouTube machine-translated subtitles and one involved an addition in a fan-translated subtitle. Among the 23 machine translation errors, 20 were corrected by adopting the corresponding fan-translated versions after checking them against the English source. The remaining three were independently retranslated by the researcher. The fan-translated addition was recorded separately.
+  </p>
+
+  <h3 data-en="5.3 Translation strategy framework" data-zh="5.3 翻譯策略框架">5.3 Translation strategy framework</h3>
+  <p data-en="Five categories were used in the codebook: Literal translation, Paraphrase, Omission, Addition and Cultural adaptation. The framework draws on translation procedures discussed by Vinay and Darbelnet (1995) and Newmark (1988). Each subtitle was assigned its dominant strategy. Strategy labels were kept separate from quality judgements such as accuracy and naturalness."
+   data-zh="本研究的編碼手冊設有五種分類：直譯、意譯、省略、增譯及文化調適。框架參考 Vinay and Darbelnet（1995）及 Newmark（1988）討論的翻譯程序。每條字幕只記錄其主要策略，並將策略分類與準確度、自然度等翻譯質素評估分開處理。">
+   Five categories were used in the codebook: Literal translation, Paraphrase, Omission, Addition and Cultural adaptation. The framework draws on translation procedures discussed by Vinay and Darbelnet (1995) and Newmark (1988). Each subtitle was assigned its dominant strategy. Strategy labels were kept separate from quality judgements such as accuracy and naturalness.
+  </p>
+
+  <h3 data-en="5.4 Pilot coding and codebook revision" data-zh="5.4 試編碼及編碼手冊修訂">5.4 Pilot coding and codebook revision</h3>
+  <p data-en="The codebook was tested on 25 subtitle entries. Each entry was coded once for machine translation and once for fan translation, producing 50 coding decisions. The pilot exercise was used to clarify the distinction between cultural adaptation and paraphrase, separate translation strategy from translation quality, identify meaningful omissions and address subtitle segmentation."
+   data-zh="研究以 25 筆字幕進行試編碼，每筆分別為機器翻譯及粉絲翻譯編碼一次，共有 50 個編碼決定。試編碼有助釐清文化調適與意譯的分別、區分翻譯策略與翻譯質素、識別有意義的省略，以及處理字幕分段問題。">
+   The codebook was tested on 25 subtitle entries. Each entry was coded once for machine translation and once for fan translation, producing 50 coding decisions. The pilot exercise was used to clarify the distinction between cultural adaptation and paraphrase, separate translation strategy from translation quality, identify meaningful omissions and address subtitle segmentation.
+  </p>
+ </div>
+
+ <!-- 6. Analysis -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">06 / Analysis</div>
+  <h2 data-en="Findings and analysis" data-zh="研究結果及分析">Findings and analysis</h2>
+
+  <h3 data-en="6.1 Corpus availability and subtitle coverage" data-zh="6.1 語料完整度及字幕覆蓋率">6.1 Corpus availability and subtitle coverage</h3>
+  <p data-en="The corpus overview shows 774 entries in total, of which 732 contain English source subtitles and 676 contain all three subtitle versions. The coverage figure of 92.3% indicates that most entries with English source text can be compared across the three versions. However, 56 English-source entries do not have a corresponding YouTube auto-translation, while 42 fan-only entries have no corresponding English source line. These entries are retained in the corpus but are not treated as complete three-way matches."
+   data-zh="語料概覽顯示，整個語料庫共有 774 筆資料，其中 732 筆具有英文原文，676 筆具備全部三種字幕版本。92.3% 的覆蓋率顯示，大部分具有英文原文的條目均可作三語比較。不過，另有 56 筆英文原文沒有相應的 YouTube 自動翻譯，而 42 筆只有粉絲字幕的資料則沒有相應英文原文。這些資料仍保留在語料庫中，但不視為完整的三語對照條目。">
+   The corpus overview shows 774 entries in total, of which 732 contain English source subtitles and 676 contain all three subtitle versions. The coverage figure of 92.3% indicates that most entries with English source text can be compared across the three versions. However, 56 English-source entries do not have a corresponding YouTube auto-translation, while 42 fan-only entries have no corresponding English source line. These entries are retained in the corpus but are not treated as complete three-way matches.
+  </p>
+
+  <h3 data-en="6.2 Video-part distribution and coverage chart" data-zh="6.2 影片部分分布及覆蓋率圖表">6.2 Video-part distribution and coverage chart</h3>
+  <p data-en="The video-part chart presents the number of entries and matched entries in each of the four video parts. It helps readers examine how the corpus is distributed across the source videos and whether all parts contribute comparable subtitle material. The overall coverage indicator summarises the proportion of English-source entries that have both Chinese subtitle versions available."
+   data-zh="影片部分圖表展示四段影片各自的字幕條目數量及三語對照條目數量，讓讀者了解語料在不同來源影片中的分布，以及各部分是否提供相近數量的字幕材料。整體覆蓋率指標則概括具有英文原文、同時亦有兩種中文字幕的條目比例。">
+   The video-part chart presents the number of entries and matched entries in each of the four video parts. It helps readers examine how the corpus is distributed across the source videos and whether all parts contribute comparable subtitle material. The overall coverage indicator summarises the proportion of English-source entries that have both Chinese subtitle versions available.
+  </p>
+
+  <h3 data-en="6.3 Pilot coding: translation strategy comparison" data-zh="6.3 試編碼：翻譯策略比較">6.3 Pilot coding: translation strategy comparison</h3>
+  <p data-en="The pilot coding charts compare the strategy frequencies in 25 machine-translated entries and 25 fan-translated entries. In the machine-translated sample, Literal translation was the dominant strategy, accounting for 20 entries (80%). Paraphrase appeared once (4%), while Omission appeared four times (16%). No Addition or Cultural adaptation was recorded."
+   data-zh="試編碼圖表比較 25 筆機器翻譯及 25 筆粉絲翻譯的策略分布。在機器翻譯樣本中，直譯佔主導地位，共有 20 筆（80%）；意譯有 1 筆（4%），省略有 4 筆（16%），沒有增譯或文化調適。">
+   The pilot coding charts compare the strategy frequencies in 25 machine-translated entries and 25 fan-translated entries. In the machine-translated sample, Literal translation was the dominant strategy, accounting for 20 entries (80%). Paraphrase appeared once (4%), while Omission appeared four times (16%). No Addition or Cultural adaptation was recorded.
+  </p>
+
+  <p data-en="The fan-translated sample showed a different distribution. Paraphrase was the most frequent strategy, with 13 entries (52%), followed by Literal translation with nine entries (36%). Omission appeared twice (8%), and Cultural adaptation appeared once (4%). No Addition was identified. These results suggest that fan translators in this pilot sample used paraphrase more frequently, while the machine-translated subtitles relied more heavily on literal translation."
+   data-zh="粉絲翻譯樣本則呈現不同分布。意譯最常見，共有 13 筆（52%），其次為直譯，共 9 筆（36%）。省略有 2 筆（8%），文化調適有 1 筆（4%），沒有發現增譯。這些結果初步顯示，試編碼樣本中的粉絲譯者較常使用意譯，而機器翻譯字幕則較依賴直譯。">
+   The fan-translated sample showed a different distribution. Paraphrase was the most frequent strategy, with 13 entries (52%), followed by Literal translation with nine entries (36%). Omission appeared twice (8%), and Cultural adaptation appeared once (4%). No Addition was identified. These results suggest that fan translators in this pilot sample used paraphrase more frequently, while the machine-translated subtitles relied more heavily on literal translation.
+  </p>
+
+  <p data-en="The higher proportion of omission in the machine-translated sample may indicate that some source information was not retained. Nevertheless, the pilot contains only 25 entries per subtitle type. These frequencies are descriptive findings from a small pilot sample and should not be generalised to all 774 corpus entries."
+   data-zh="機器翻譯樣本中較高比例的省略，可能反映部分原文資訊未有完整保留。然而，每種字幕版本的試編碼樣本只有 25 筆，因此這些數字只屬小規模試編碼的描述性結果，不應直接推廣至全部 774 筆語料。">
+   The higher proportion of omission in the machine-translated sample may indicate that some source information was not retained. Nevertheless, the pilot contains only 25 entries per subtitle type. These frequencies are descriptive findings from a small pilot sample and should not be generalised to all 774 corpus entries.
+  </p>
+
+  <h3 data-en="6.4 Manual verification findings" data-zh="6.4 人工核實結果">6.4 Manual verification findings</h3>
+  <p data-en="Manual verification identified errors in 24 of 51 checked entries, a rate of approximately 47.1%. Most identified errors occurred in the YouTube machine-translated subtitles (23 entries), while one error involved an addition in the fan translation. This finding shows why machine-generated and fan-produced subtitles should both be checked against the source rather than assuming that either version is always accurate."
+   data-zh="人工核實在 51 筆已檢查資料中發現 24 筆錯誤，比例約為 47.1%。大部分錯誤出現在 YouTube 機器翻譯字幕（23 筆），另有 1 筆涉及粉絲翻譯的增譯問題。這說明兩種字幕均需要對照原文核實，不能假設其中一種翻譯必然準確。">
+   Manual verification identified errors in 24 of 51 checked entries, a rate of approximately 47.1%. Most identified errors occurred in the YouTube machine-translated subtitles (23 entries), while one error involved an addition in the fan translation. This finding shows why machine-generated and fan-produced subtitles should both be checked against the source rather than assuming that either version is always accurate.
+  </p>
+
+  <h3 data-en="6.5 Limitations" data-zh="6.5 研究限制">6.5 Limitations</h3>
+  <p data-en="This study focuses on one episode of one Thai series and four YouTube video parts. The findings therefore cannot represent all Thai drama subtitles, all fan translations or all machine translation systems. The manual verification sample contains 51 entries, while the strategy comparison is based on a separate pilot coding exercise of 25 entries per subtitle type. These two samples serve different purposes and should not be combined."
+   data-zh="本研究只集中於一部泰劇的單一集數及四段 YouTube 影片，因此研究結果不能代表所有泰劇字幕、所有粉絲翻譯或所有機器翻譯系統。人工核實樣本有 51 筆，而翻譯策略比較則來自另一項試編碼工作，每種字幕版本各有 25 筆。兩組樣本用途不同，不應混為一談。">
+   This study focuses on one episode of one Thai series and four YouTube video parts. The findings therefore cannot represent all Thai drama subtitles, all fan translations or all machine translation systems. The manual verification sample contains 51 entries, while the strategy comparison is based on a separate pilot coding exercise of 25 entries per subtitle type. These two samples serve different purposes and should not be combined.
+  </p>
+  <p data-en="Some entries also lack one of the subtitle versions, which limits direct comparison. In addition, subtitle segmentation and differences in timing may affect how individual lines are paired. The pilot coding results are based on a small sample and reflect the researcher's application of the operational codebook."
+   data-zh="此外，部分條目缺少其中一種字幕版本，限制了直接比較的範圍。字幕分段及時間戳差異亦可能影響個別字幕的配對方式。試編碼結果來自小型樣本，並反映研究者如何運用本研究的操作性編碼手冊。">
+   Some entries also lack one of the subtitle versions, which limits direct comparison. In addition, subtitle segmentation and differences in timing may affect how individual lines are paired. The pilot coding results are based on a small sample and reflect the researcher's application of the operational codebook.
+  </p>
+ </div>
+
+ <!-- 7. Conclusion -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">07 / Conclusion</div>
+  <h2 data-en="Conclusion" data-zh="研究結論">Conclusion</h2>
+  <p data-en="This project established a three-version subtitle corpus and used manual verification and pilot coding to compare YouTube machine-translated and fan-translated Traditional Chinese subtitles. The pilot results indicate a higher frequency of literal translation in the machine-translated sample and a higher frequency of paraphrase in the fan-translated sample. Manual verification also identified a number of machine translation errors, while showing that fan translations may contain problems as well."
+   data-zh="本研究建立了包含三種字幕版本的語料庫，並透過人工核實及試編碼，比較 YouTube 機器翻譯與粉絲翻譯的繁體中文字幕。試編碼結果顯示，機器翻譯樣本較常使用直譯，而粉絲翻譯樣本則較常使用意譯。人工核實亦發現多項機器翻譯錯誤，同時顯示粉絲翻譯亦可能存在問題。">
+   This project established a three-version subtitle corpus and used manual verification and pilot coding to compare YouTube machine-translated and fan-translated Traditional Chinese subtitles. The pilot results indicate a higher frequency of literal translation in the machine-translated sample and a higher frequency of paraphrase in the fan-translated sample. Manual verification also identified a number of machine translation errors, while showing that fan translations may contain problems as well.
+  </p>
+  <p data-en="Overall, the project demonstrates the value of comparing both Chinese versions with a shared English source. The findings are preliminary and limited to the selected episode and samples, but they provide a basis for further investigation using a larger and more extensively coded dataset."
+   data-zh="整體而言，本研究顯示以共同的英文原文對照兩種中文字幕具有研究價值。雖然結果仍屬初步發現，亦受限於所選劇集及樣本規模，但可為日後使用更大規模、標註更完整的語料進一步研究提供基礎。">
+   Overall, the project demonstrates the value of comparing both Chinese versions with a shared English source. The findings are preliminary and limited to the selected episode and samples, but they provide a basis for further investigation using a larger and more extensively coded dataset.
+  </p>
+ </div>
+
+ <!-- 8. Reflection -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">08 / Reflection</div>
+  <h2 data-en="Research reflection" data-zh="研究反思">Research reflection</h2>
+  <p data-en="Through this project, I learned that subtitle comparison involves more than checking whether a translation is grammatically correct. It requires attention to meaning, tone, context, cultural expressions and the relationship between subtitle segments. I also learned that a translation that sounds natural may still differ from the source meaning, while a literal translation may contain errors."
+   data-zh="透過這次研究，我了解到字幕比較並不只是檢查譯文在文法上是否正確，還需要留意意思、語氣、語境、文化表達，以及不同字幕分段之間的關係。我亦學到，聽起來自然的譯文仍可能偏離原文意思，而直譯亦不代表沒有錯誤。">
+   Through this project, I learned that subtitle comparison involves more than checking whether a translation is grammatically correct. It requires attention to meaning, tone, context, cultural expressions and the relationship between subtitle segments. I also learned that a translation that sounds natural may still differ from the source meaning, while a literal translation may contain errors.
+  </p>
+  <p data-en="The manual verification process was particularly important because it required me to return to the English source instead of accepting an AI-generated judgement automatically. I also found that the codebook needed clearer decision rules when categories overlapped. Testing it on 25 entries helped me refine the distinction between paraphrase and cultural adaptation, and between translation strategy and translation quality."
+   data-zh="人工核實尤其重要，因為這個過程要求我重新對照英文原文，而不是直接接受 AI 的判斷。我亦發現，當不同分類出現重疊時，編碼手冊需要更清晰的判斷準則。透過 25 筆試編碼，我進一步釐清了意譯與文化調適，以及翻譯策略與翻譯質素之間的分別。">
+   The manual verification process was particularly important because it required me to return to the English source instead of accepting an AI-generated judgement automatically. I also found that the codebook needed clearer decision rules when categories overlapped. Testing it on 25 entries helped me refine the distinction between paraphrase and cultural adaptation, and between translation strategy and translation quality.
+  </p>
+  <p data-en="Finally, I gained practical experience in organising subtitle data, documenting research decisions and presenting findings through an interactive bilingual website. The project has strengthened my understanding of the importance of transparent methods, careful checking and clearly stated research limitations."
+   data-zh="最後，我亦累積了整理字幕資料、記錄研究決定，以及透過互動式雙語網站展示研究結果的實際經驗。這次專題讓我更明白研究方法透明、仔細核對資料，以及清楚交代研究限制的重要性。">
+   Finally, I gained practical experience in organising subtitle data, documenting research decisions and presenting findings through an interactive bilingual website. The project has strengthened my understanding of the importance of transparent methods, careful checking and clearly stated research limitations.
+  </p>
+ </div>
+
+ <!-- References and data -->
+ <div class="panel" style="margin-top:18px">
+  <div class="eyebrow">References &amp; Data</div>
+  <h2 data-en="References and corpus access" data-zh="參考文獻及語料資料">References and corpus access</h2>
+  <p>Newmark, P. (1988). <em>A Textbook of Translation</em>. Prentice Hall.</p>
+  <p>Vinay, J.-P., &amp; Darbelnet, J. (1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em> (J. C. Sager &amp; M.-H. Hamel, Trans.). John Benjamins.</p>
+
+  <h3 data-en="YouTube source materials" data-zh="YouTube 原始影片資料">YouTube source materials</h3>
+  <ul>
+   <li><a href="https://youtu.be/QQ1gcgbP3cA" target="_blank" rel="noopener">Video part 1</a></li>
+   <li><a href="https://youtu.be/qKyudMNp4YU" target="_blank" rel="noopener">Video part 2</a></li>
+   <li><a href="https://youtu.be/MRGmCZSkkeg" target="_blank" rel="noopener">Video part 3</a></li>
+   <li><a href="https://youtu.be/O9A6anJhDTs" target="_blank" rel="noopener">Video part 4</a></li>
+  </ul>
+
+  <p class="muted"
+   data-en="The downloadable workbook contains the organised subtitle corpus and supporting research materials."
+   data-zh="可下載的 Excel 工作簿包含整理後的字幕語料及相關研究資料。">
+   The downloadable workbook contains the organised subtitle corpus and supporting research materials.
+  </p>
+  <p>
+   <a class="btn" href="downloads/ThamePo_EP1_GitHub_Ready_AI_Assisted_Annotation.xlsx" download
+    data-en="Download corpus workbook"
+    data-zh="下載語料 Excel 工作簿">Download corpus workbook</a>
+  </p>
+ </div>
+
 </section>
+
 
 <section class="view" id="ai">
  <div class="panel"><div class="eyebrow">05 / AI Declaration</div><h2>Use of AI tools</h2>
