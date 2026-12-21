@@ -352,5 +352,18 @@ $("search").addEventListener("input",applyFilters);$("partFilter").addEventListe
 $("detailPrev").addEventListener("click",()=>{if(selectedIndex>0)showDetail(corpus[selectedIndex-1].id)});$("detailNext").addEventListener("click",()=>{if(selectedIndex<corpus.length-1)showDetail(corpus[selectedIndex+1].id)});
 
 init();
+function setLanguage(lang) {
+  document.querySelectorAll('[data-en][data-zh]').forEach(element => {
+    element.textContent = lang === 'zh'
+      ? element.getAttribute('data-zh')
+      : element.getAttribute('data-en');
+  });
+
+  document.getElementById('langEN').classList.toggle('active', lang === 'en');
+  document.getElementById('langZH').classList.toggle('active', lang === 'zh');
+
+  document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
+}
+ setLanguage('en');
 </script>
 </body></html>
