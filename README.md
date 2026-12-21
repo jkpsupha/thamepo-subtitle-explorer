@@ -6,7 +6,7 @@ A static, GitHub Pages-ready interactive explorer for an English–Traditional C
 - `index.html` — website interface and interactive functions
 - `data/corpus.json` — 774 corpus records, including preliminary annotation fields where available
 - `data/stats.json` — corpus totals, per-part statistics and pilot annotation summary
-- `downloads/ThamePo_EP1_GitHub_Ready_AI_Assisted_Annotation.xlsx` — Excel workbook with the corpus, codebook and annotation-status tracking
+- `downloads/ThamePo_Workbook.xlsx` — Excel workbook with the corpus, codebook and annotation-status tracking
 
 ## Publish with GitHub Pages
 1. Upload `index.html`, the `data` folder, the `downloads` folder and this README to the repository root.
